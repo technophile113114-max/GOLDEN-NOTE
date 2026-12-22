@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLDEN NOTE</title>
+     <style>body {
+    position: relative;
+}
+
+.watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+   color: rgba(255, 215, 0, 0.05);
+    font-size: 75px;
+    font-weight: 900;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 99999;
+}
+
+
+<style>
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid #b8860b;
+}
+
+header h1 {
+    color: #ffd700;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+header input {
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: 1px solid #ffd700;
+    background: #222;
+    color: white;
+    outline: none;
+}
+
+/* SECTIONS */
+section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: #ffd700;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* HOME */
+#home {
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #151515, #29200a, #080808);
+}
+
+#home h2 {
+    font-size: 42px;
+}
+
+#home h3 {
+    color: #e6c45a;
+    margin-bottom: 20px;
+}
+
+#home p {
+    max-width: 650px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+section a {
+    display: inline-block;
+    background: #d4af37;
+    color: black;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+section a:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* MUSIC CARDS */
+.music-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.music-card {
+    background: #171717;
+    padding: 18px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.music-card:hover {
+    transform: translateY(-8px);
+    border-color: #ffd700;
+    box-shadow: 0 5px 20px rgba(255, 215, 0, 0.15);
+}
+
+.music-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.music-card h3 {
+    color: #ffd700;
+    margin: 15px 0 10px;
+}
+
+.music-card p {
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.music-card a {
+    font-size: 13px;
+}
+
+/* CATEGORIES */
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+}
+
+.category-card {
+    background: #191919;
+    border: 1px solid #444;
+    padding: 25px 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    background: #d4af37;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* YOUTUBE */
+#youtube {
+    background: #151515;
+}
+
+#youtube p {
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+/* ABOUT */
+#about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #ccc;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #b8860b;
+}
+
+footer h2 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aaa;
+    margin: 8px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #home h2 {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
+</style>
+
+
+</style>
+</head>
+
+<body>
+
+    <div class="watermark">GOLDEN NOTE</div>
+    
+    <!-- HEADER -->
+    <header>
+        <h1>🎵 GOLDEN NOTE</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#trending">Trending</a>
+            <a href="#categories">Categories</a>
+            <a href="#latest">Latest Songs</a>
+            <a href="#about">About</a>
+        </nav>
+
+       <input type="text" id="songSearch" placeholder="Search your favourite songs...">
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home">
+        <h2>WELCOME TO GOLDEN NOTE</h2>
+        <h3>EVERY GENRE • ONE DESTINATION</h3>
+
+        <p>
+            Discover the world of music. Enjoy Bollywood,
+            Romantic, Pop, Rock, Devotional, Classical and
+            many more musical experiences.
+        </p>
+
+        <a href="#categories">Explore Music</a>
+    </section>
+
+
+    <!-- TRENDING SONGS -->
+    <section id="trending">
+        <h2>🔥 Trending Songs</h2>
+
+        <div class="music-container">
+
+            <div class="music-card">
+                <h3>Trending Song 1</h3>
+                 <img src="song1.jpg" alt="Song Cover">
+                <p>Ishq Manzoor Hai To Kudiye N</p>
+                <a href=https://youtu.be/tfty8yXkXNo?si=33zwu28PK5tLB5Pt">▶ Watch Now</a>
+            </div>
+
+            <div class="music-card">
+                <h3>Trending Song 2</h3>
+                 <img src="song2.jpg" alt="Song Cover">
+                <p>Ram Jam Backstage</p>
+                <a href="https://youtu.be/YoZZa0tPhPo?si=vojOFH2pPAcFQFi1">▶ Watch Now</a>
+            </div>
+
+            <div class="music-card">
+                <h3>Trending Song 3</h3>
+                  <img src="song3.jpg" alt="Song Cover">
+                <p>Om Namo Bhagavate Vasudevaya </p>
+                <a href="https://youtu.be/JtX65mZ__ow?si=wCXTn6NPLz994ZU6">▶ Watch Now</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MUSIC CATEGORIES -->
+    <section id="categories">
+        <h2>🎧 Explore Music Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">❤️ Romantic</div>
+            <div class="category-card">🎤 Bollywood</div>
+            <div class="category-card">🔥 Party & Dance</div>
+            <div class="category-card">🙏 Devotional</div>
+            <div class="category-card">💔 Sad & Emotional</div>
+            <div class="category-card">🎸 Rock & Pop</div>
+            <div class="category-card">🎹 Classical</div>
+            <div class="category-card">🎼 Instrumental</div>
+
+        </div>
+    </section>
+
+
+    <!-- LATEST SONGS -->
+    <section id="latest">
+        <h2>✨ Latest Music Uploads</h2>
+
+        <div class="music-container">
+
+            <div class="music-card">
+                <h3>Latest Song 1</h3>
+                 <img src="latest1.jpg" alt="Latest Song">
+                <p>Ishq Manzoor Hai To Kudiye N</p>
+                <a href="https://youtu.be/pFZ1LpCT0XE?si=lsftOczsKrvQ-OYR">Watch on YouTube</a>
+            </div>
+
+            <div class="music-card">
+                <h3>Latest Song 2</h3>
+                <img src="latest2.jpg" alt="Latest Song">
+                <p>BAIRAN ❤️</p>
+                <a href="https://youtu.be/O8bA6dQW5wk?si=eYT0SOpJCIIKACDZ">Watch on YouTube</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- YOUTUBE CHANNEL -->
+    <section id="youtube">
+        <h2>📺 Join GOLDEN NOTE on YouTube</h2>
+
+        <p>
+            Subscribe to our YouTube channel and enjoy
+            the latest songs, music collections and mashups. ❤️
+        </p>
+
+        <a href="https://www.youtube.com/@Mashup-f8s/videos" target="_blank">
+            Subscribe Now 🔔
+        </a>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About GOLDEN NOTE</h2>
+
+        <p>
+            GOLDEN NOTE is a music platform created for music
+            lovers. Our goal is to bring different genres of
+            music together in one place.
+            From romantic melodies to energetic party songs,
+            discover music that matches your mood.
+            🎶 **WELCOME TO GOLDEN NOTE!** 🎶
+
+Where every note creates magic and every melody touches the heart! ❤️
+
+Welcome to **GOLDEN NOTE**, your destination for beautiful music, soulful melodies, amazing tunes, and unforgettable musical moments.
+
+Here, you'll discover music that inspires, entertains, relaxes, and brings happiness to your life. 🎧
+
+✨ Subscribe to GOLDEN NOTE and become a part of our musical family!
+
+🔔 Don't forget to LIKE, SHARE & SUBSCRIBE!
+
+**GOLDEN NOTE – Feel the Music, Live the Melody!** 🎼💛
+        </p>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>🎵 GOLDEN NOTE</h2>
+        <p>Every Genre • One Destination</p>
+
+        <p>© 2026 GOLDEN NOTE. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
+    </footer>
+
+    <!-- SEARCH JAVASCRIPT -->
+    <script>
+        const searchInput = document.getElementById("songSearch");
+
+        searchInput.addEventListener("input", function () {
+            let searchValue = this.value.toLowerCase();
+
+            let songs = document.querySelectorAll(".music-card");
+
+            songs.forEach(function (song) {
+                let songName = song.innerText.toLowerCase();
+
+                if (songName.includes(searchValue)) {
+                    song.style.display = "";
+                } else {
+                    song.style.display = "none";
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
